@@ -8,11 +8,9 @@ Een realiserende oplossing voor dit project was voor mij het bedenken hoe ik de 
 ![image](https://user-images.githubusercontent.com/112856021/216604141-aa4ec3ea-08db-413a-abeb-55441f1352e0.png)
 
 ## ontwerpen
-
 Voorafgaand ik begin met het bouwen van oplossingen voor de opdracht gever begin ik eerst met het analyseren en schetsen van de opdracht. Het schetsen maakt ook deel uit van de development-lifecycle. Door te schetsen krijg ik een beter beeld van wat mij allemaal te verwachten staat. Ook geeft het mij een overzicht hoe ik alles ga aanpakken. Tijdens het maken van een schets leer je ook de processen te verkennen die je allemaal te verwachten staat. 
 
 ### De animatie
-
 Voordat ik begon met het bouwen van dit project heb ik eerst nog ideeën geschetst voor toepasselijke animaties voor in mijn website. Omdat ik veel ideeën had en er voor koos om er maar 1 te gebruiken koos ik ervoor om ze allemaal te schetsen en vervolgens aan mij squad te laten zien. Zij kozen dan vervolgens welke 2 schetsen zij het leukste vonden. De schets die uiteindelijk de meeste stemmen had gebruikte ik in mijn website voor de opdrachtgever. Tijdens het laten zien van mijn schets legde ik de animatie zo begrijpelijk mogelijk. Ik vertelde hoe de animatie activeerde, wat het animeert en waarvoor je het zou gebruiken. Uiteindelijk kozen de meeste klasgenoten voor de animatie waarin je een reeks foto’s achter elkaar ziet verschijnen.
 
 ![image](https://user-images.githubusercontent.com/112856021/216604325-1c55a15c-e0c8-4d6d-9a60-aa82d20a46a8.png)
