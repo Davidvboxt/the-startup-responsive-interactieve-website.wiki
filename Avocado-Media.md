@@ -30,4 +30,17 @@ Het project heb ik gedeeld in GitHub zodat ik feedback en issues kan ontvangen v
 ## Testen
 In dit testfase kijk ik of alles werkt op de manier hoe ik het wil. Vaak merk ik tijdens het testen de scherm kleiner maak dat sommige elementen nog niet mobile responsive zijn. Dit verbeter ik meestal door de element een breakdown te geven. In andere woorden, ik zorg ervoor dat de element bij een bepaald breedte een andere positie of grootte krijgt. 
 
+### De Lighthouse test
+![image](https://user-images.githubusercontent.com/112856021/225134811-7b6d2e87-fb8f-422b-b9ad-d230b56fb8a5.png)
+
+Ook heb ik de lighthouse test gedaan voor de beste toegankelijkehid voor mijn website. 
+
+In de lighthouse test wordt er bijvoorbeeld verteld dat de achtergrond- en voorgrondkleuren eenonvoldoende contrastverhouding hebben. Dit heb ik proberen op te lossen door de kleuren in mijn website donkerder te maken voor een betere contrastverhouding.
+
+Ook verget ik een lang attribute te plaatsen. Dat heb ik verbetererd door een lang=nl in mijn html tag te plaatsen.
+
+En de kopelementen stonden ​​niet in opeenvolgend aflopende volgorde. In mijn code ging ik namelijk van h2 naar h4 toe. Door dit te verbeterde veranderde ik de h4 in een h3 voor een beter aflopende volgorde.
+
+
+
 
